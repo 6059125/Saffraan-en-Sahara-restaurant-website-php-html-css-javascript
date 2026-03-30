@@ -1,3 +1,6 @@
+:root{
+    --primary-font-family: Poppins, sans-serif;
+}
 * {
     margin: 0;
     padding: 0;
@@ -117,4 +120,19 @@ footer small {
     width: 10vw;
     height: auto;
     margin-left: auto;
+}
+
+
+/* Index Pagina */
+
+
+
+
+.mainContent{
+    height: 90vh;
+}
+
+
+#indexText{
+    font-family: var(--primary-font-family);
 }
