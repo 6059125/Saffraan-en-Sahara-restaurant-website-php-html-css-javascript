@@ -1,6 +1,7 @@
 :root{
     --primary-font-family: Poppins, sans-serif;
 }
+
 * {
     margin: 0;
     padding: 0;
@@ -125,14 +126,23 @@ footer small {
 
 /* Index Pagina */
 
-
-
-
 .mainContent{
     height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 
-#indexText{
+.indexText{
     font-family: var(--primary-font-family);
+    font-size: 1.5rem;
+}
+
+#hero-afbeelding{
+    width: 50%;
+    height: auto;
+    position: absolute;
+    top: 0;
+    left: 0;
 }
