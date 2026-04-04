@@ -367,6 +367,76 @@ header nav a.actief {
     font-size: 1rem;
 }
 
+#reserveren {
+    padding: 4rem 2rem;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+#reserveren h1 {
+    font-size: 2rem;
+    color: var(--goud);
+    margin-bottom: 0.5rem;
+}
+
+#reserveren > p {
+    color: var(--muted);
+    margin-bottom: 2rem;
+}
+
+form {
+    background: linear-gradient(rgba(255, 247, 228, 0.5), rgba(255, 247, 228, 0.6)), 
+                url("../images/Gemini_Generated_Image_7xafef7xafef7xaf.png") center/cover no-repeat;;
+    border: 1px solid var(--rand);
+    border-radius: 12px;
+    padding: 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+}
+
+.veld {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.veld.breed {
+    grid-column: 1 / -1;
+}
+
+label {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--tekst);
+}
+
+input,
+select,
+textarea {
+    padding: 0.65rem 0.9rem;
+    border: 1px solid var(--rand);
+    border-radius: 6px;
+    font-family: var(--font);
+    font-size: 0.95rem;
+    background: var(--bg);
+    color: var(--tekst);
+    transition: border-color 0.2s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--goud);
+    box-shadow: 0 0 0 3px rgba(185,134,11,0.15);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
 @media (max-width: 768px) {
     #menu-btn { 
         display: flex; 
@@ -428,6 +498,18 @@ header nav a.actief {
 
     .menu-overlay {
         grid-template-columns: 1fr;
+    }
+    
+    #reserveren { 
+        padding: 2rem 1rem; 
+    }
+    
+    form { 
+        grid-template-columns: 1fr; 
+    }
+    
+    .veld.breed { 
+        grid-column: 1; 
     }
 }
 
