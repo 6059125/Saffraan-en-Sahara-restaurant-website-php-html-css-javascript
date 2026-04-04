@@ -18,7 +18,7 @@
         </ul>
     </nav>
 
-    <address>
+    <section>
         <h3>Contact</h3>
         <p>
             Herengracht 6<br>
@@ -26,7 +26,7 @@
         </p><br>
         <p><a href="tel:+31612345678">+31 6 12345678</a></p>
         <p><a href="mailto:info@saffraansahara.nl">info@saffraansahara.nl</a></p>
-    </address>
+    </section>
 
     <section>
         <h3>Openingstijden</h3>
