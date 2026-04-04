@@ -437,6 +437,71 @@ textarea {
     min-height: 100px;
 }
 
+#vacatures {
+    padding: 4rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#vacatures h1 {
+    font-size: 2rem;
+    color: var(--goud);
+    margin-bottom: 2rem;
+}
+
+#vacatures ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.vacature {
+    background: var(--surface);
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--rand);
+    display: flex;
+    flex-direction: column;
+}
+
+.vacature img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.vacature article {
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.vacature h2 {
+    font-size: 1.1rem;
+    color: var(--goud);
+    margin-bottom: 0.5rem;
+}
+
+.vacature p {
+    font-size: 0.9rem;
+    color: var(--muted);
+    flex: 1;
+    margin-bottom: 1rem;
+}
+
+.badge {
+    display: inline-block;
+    background: var(--goud);
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 99px;
+    margin-bottom: 0.75rem;
+    align-self: flex-start;
+}
+
 @media (max-width: 768px) {
     #menu-btn { 
         display: flex; 
@@ -510,6 +575,10 @@ textarea {
     
     .veld.breed { 
         grid-column: 1; 
+    }
+    
+    #vacatures { 
+        padding: 2rem 1rem; 
     }
 }
 
