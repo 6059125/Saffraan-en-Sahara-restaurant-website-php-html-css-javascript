@@ -9,6 +9,29 @@
     --font:     'Poppins', sans-serif;
 }
 
+html.dark {
+    --bg: #1a1209;
+    --surface: #2a1e0a;
+    --goud: #e0a825;
+    --goud-dk: #c8900f;
+    --tekst: #f5e8c8;
+    --muted: #c4a55a;
+    --rand: #4a3510;
+}
+
+html.groot {
+    font-size: 1.25rem;
+}
+
+html.contrast {
+    --bg: #ffffff;
+    --surface: #ffffff;
+    --goud: #5a3700;
+    --tekst: #000000;
+    --muted: #222222;
+    --rand: #000000;
+}
+
 html {
     font-family: var(--font);
     background-color: var(--bg);
@@ -97,6 +120,23 @@ header nav a:hover,
 header nav a.actief {
     color: var(--goud);
     text-decoration: none;
+}
+
+#a11y-bar {
+    display: flex;gap: 0.4rem;
+}
+#a11y-bar button {
+    background: none;
+    border: 1px solid var(--rand);
+    border-radius: 6px;
+    padding: 3px 8px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    color: var(--tekst);
+    font-family: var(--font);}
+    
+#a11y-bar button:hover {
+    background: var(--rand);
 }
 
 #menu-btn {
