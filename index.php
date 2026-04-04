@@ -28,7 +28,7 @@
             <p>Kom langs bij een van onze locaties en voel je direct thuis. Elke vestiging heeft zijn eigen charme, maar overal geniet je van dezelfde gastvrijheid en kwaliteit.</p>
             <ul class="kaarten">
                 <li>
-                            <a href="locatie.php" class="btn">Bekijk locatie</a>
+                    <a href="locatie.php" class="btn">Bekijk locatie</a>
                 </li>
             </ul>
         </section>
