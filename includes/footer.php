@@ -20,8 +20,8 @@
             <h3>Contact</h3>
             <address>
                 <p>Herengracht 6<br>2511 EH Den Haag</p>
-                <p>+31 6 12345678</p>
-                <p>info@saffraansahara.nl</p>
+                <p><a href="tel:+31612345678">+31 6 12345678</a></p>
+                <p><a href="mailto:info@saffraansahara.nl">info@saffraansahara.nl</a></p>
             </address>
         </section>
 
@@ -36,7 +36,7 @@
     </section>
 
     <section id="footer-bottom">
-        <img src="images/logo_safraan_en_sahara.png" alt="Logo Saffraan en Sahara"/>
+        <img src="images/logo_safraan_en_sahara.png" class="footer-logo" alt="Logo Saffraan en Sahara"/>
         <small>© 2026 Saffraan & Sahara · Alle rechten voorbehouden</small>
     </section>
 </footer>
