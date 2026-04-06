@@ -20,8 +20,8 @@
             <h3>Contact</h3>
             <address>
                 <p>Herengracht 6<br>2511 EH Den Haag</p>
-                <p><a href="tel:+31612345678">+31 6 12345678</a></p>
-                <p><a href="mailto:info@saffraansahara.nl">info@saffraansahara.nl</a></p>
+                <p><a>+31 6 12345678</a></p>
+                <p><a>info@saffraansahara.nl</a></p>
             </address>
         </section>
 
